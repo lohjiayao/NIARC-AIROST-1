@@ -39,6 +39,9 @@ This was a team project; the competition result belongs to the entire team, not 
 
 ## CAD and challenge materials
 
-This repository currently contains the public case-study documentation and CAD render. The original SolidWorks assembly and component files are being reviewed for authorship, third-party component licences and team permission before any open-source release. The official competition rulebook is not redistributed here; use the linked public competition overview.
+- [Download RobotV3.SLDASM](cad/RobotV3.SLDASM) — native SolidWorks top-level assembly from my robot design work.
+- [View the CAD render](images/RobotV3.jpg).
+
+The assembly references separate SolidWorks component files. Those parts are not included in this initial release, so this file is not a complete rebuildable Pack and Go package. The team-owned and third-party component files are excluded pending their authorship, permissions and licence review. The official competition rulebook is not redistributed here; use the linked public competition overview.
 
 No licence is asserted over third-party CAD models, team-owned materials or competition publications.
