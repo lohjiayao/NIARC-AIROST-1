@@ -2,6 +2,10 @@
 
 Personal engineering portfolio case study | Loh Jia Yao | Universiti Teknologi Malaysia
 
+![Robot V3 SolidWorks CAD render](images/RobotV3.jpg)
+
+*SolidWorks render of the team's robot, showing its mechanical layout.*
+
 ## Achievement
 
 - **Champion**, NI Autonomous Robotics Competition (NI ARC) 2025.
@@ -27,8 +31,14 @@ This was a team project; the competition result belongs to the entire team, not 
 - [UTM AIROST / Faculty of Electrical Engineering: competition result, team members and photographs](https://fke.utm.my/airost/2025/12/11/3404/)
 - [USM Engineering Campus: organizer's event and challenge overview](https://www.eng.usm.my/index.php/en/news/news-list/1243-utm-dominates-ni-autonomous-robotics-competition-2025-at-usm-engineering-campus)
 
+## Challenge and design context
+
+[Read the Urban Agro Arena challenge summary](challenge.md).
+
+[LinkedIn project post](https://www.linkedin.com/feed/update/urn:li:activity:7542293113785221120/)
+
 ## CAD and challenge materials
 
-This repository currently contains the public case-study documentation only. The original SolidWorks assembly and component files are being reviewed for authorship, third-party component licences and team permission before any open-source release. The official competition rulebook is not redistributed here; use the linked public competition overview.
+This repository currently contains the public case-study documentation and CAD render. The original SolidWorks assembly and component files are being reviewed for authorship, third-party component licences and team permission before any open-source release. The official competition rulebook is not redistributed here; use the linked public competition overview.
 
 No licence is asserted over third-party CAD models, team-owned materials or competition publications.
